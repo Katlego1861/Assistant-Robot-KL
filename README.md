@@ -41,9 +41,6 @@ Main connections:
 - Bluetooth control handled by the ESP32’s built-in Bluetooth module  
 - Power supplied by 4x 18650 batteries through a DC-DC step-down converter
 
-Important:  
-Always connect the battery negative directly to the common ground.  
-Do not route high current through the switch to the converter; use the switch on the positive line only.
 
 ---
 
